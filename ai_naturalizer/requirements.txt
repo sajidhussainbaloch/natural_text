@@ -1,0 +1,27 @@
+# Core LLM backend (CPU-friendly GGUF)
+llama-cpp-python>=0.2.56
+
+# Semantic similarity / embeddings
+sentence-transformers>=2.7.0
+
+# Document ingestion
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# NLP utilities
+nltk>=3.8.1
+
+# Readability metrics
+textstat>=0.7.3
+
+# Grammar checking (manages its own local LanguageTool Java server)
+language-tool-python>=2.7.1
+
+# UI
+gradio>=4.31.0
+
+# Data / persistence
+pandas>=2.2.0
+
+# Numerical
+numpy>=1.26.0
